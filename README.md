@@ -409,5 +409,5 @@ General notes:
 * Yana Lerner
     * [Birthday calcluator](https://github.com/YanaLerner10/python-course-assignments/tree/main/day02)
 
-
+## Note
 
